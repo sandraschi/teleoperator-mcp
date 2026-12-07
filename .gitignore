@@ -56,3 +56,6 @@ reports/
 
 # CUA smoke-test artifacts
 cua-reports/
+
+# editor and agent backup files
+*.bak_*
